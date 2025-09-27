@@ -1,0 +1,12 @@
+/* Google Fonts import first */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Tailwind layers */
+@import "tailwindcss";
+
+
+/* Custom CSS */
+:root {
+  font-family: 'Roboto', sans-serif;
+  color-scheme: dark;
+}
